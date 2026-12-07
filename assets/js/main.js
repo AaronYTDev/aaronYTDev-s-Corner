@@ -28,7 +28,6 @@
       var next = theme === "dark" ? "light" : "dark";
       toggle.setAttribute("aria-label", "Switch to " + next + " theme");
       toggle.setAttribute("title", "Switch to " + next + " theme");
-      toggle.setAttribute("aria-pressed", String(theme === "light"));
     }
   }
 
@@ -140,15 +139,5 @@
   if (counter) {
     var scope = counter.closest("main") || document;
     counter.textContent = String(scope.querySelectorAll(".entries .entry").length);
-  }
-
-  /* Destroy this page buttons */
-  // Point every destroy button at Sprite Fusion's sandbox with this exact
-  // page's URL, so it works no matter what domain the site is served from.
-  var destroyLinks = document.querySelectorAll(".destroy-page");
-  var destroyBase = "https://destroy.spritefusion.com/?url=";
-  for (var d = 0; d < destroyLinks.length; d++) {
-    destroyLinks[d].href =
-      destroyBase + encodeURIComponent(window.location.href);
   }
 })();

@@ -2,15 +2,15 @@
 
 Source for my site: https://aaronytdevs-corner.netlify.app/
 
-Plain HTML, CSS, and vanilla JavaScript. No build step, no npm, no bundler.
-Netlify serves the files in this repo as they are.
+Plain HTML, CSS, and a little vanilla JavaScript. No build step, no npm, no
+bundler. Netlify serves the files in this repository as they are.
 
 ## Structure
 
 ```
 index.html            Home page
 TPOAF.html            "The Plaster Of All Files", shared files
-example.html          Example page
+colophon.html         How the site is built
 fileremoved.html      File removed page
 404.html              Not found page, used automatically by Netlify
 articles/             The writing section
@@ -20,6 +20,9 @@ articles/             The writing section
 assets/
   css/style.css       Shared theme, paper by default with a dark mode
   js/main.js          Theme toggle, mobile nav, active links, reading progress
+_redirects            301 from the old /example.html path
+sitemap.xml           Page list for search engines
+robots.txt            Crawl rules and the sitemap location
 ```
 
 ## Theme
@@ -27,6 +30,9 @@ assets/
 Paper coloured by default, warm dark mode behind the toggle in the header. The
 choice goes into `localStorage`. If a visitor has never picked one, the page
 follows their `prefers-color-scheme` instead.
+
+The palette is a small set of custom properties at the top of `style.css`.
+Changing a theme means changing those values, not the rules below them.
 
 ## Adding a post
 
@@ -37,6 +43,13 @@ follows their `prefers-color-scheme` instead.
 
 The post count on the writing index is counted from the page at load time, so
 only the static fallback number in the HTML needs a bump.
+
+## Conventions
+
+- Semantic HTML, one `h1` per page, headings in order.
+- Internal links are relative; the 404 page uses root-relative paths.
+- New pages copy the header and footer from `index.html` unchanged.
+- Body copy uses straight sentences and full stops. No filler.
 
 ## License
 

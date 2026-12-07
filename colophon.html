@@ -3,8 +3,26 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Example page · aaronYTDev's corner</title>
-    <meta name="description" content="An example page by aaronYTDev." />
+    <meta name="author" content="aaronYTDev" />
+    <meta
+      name="theme-color"
+      content="#faf8f3"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#191713"
+      media="(prefers-color-scheme: dark)"
+    />
+    <link
+      rel="canonical"
+      href="https://aaronytdevs-corner.netlify.app/colophon.html"
+    />
+    <title>Colophon · aaronYTDev's corner</title>
+    <meta
+      name="description"
+      content="How this site is built: typefaces, colours, markup, and the files behind it."
+    />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23faf8f3'/%3E%3Crect x='4.5' y='4.5' width='55' height='55' fill='none' stroke='%23a8431f' stroke-width='3'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%231c1916'%3Ea%3C/text%3E%3C/svg%3E"
@@ -45,7 +63,7 @@
           <a class="nav__link" href="index.html">home</a>
           <a class="nav__link" href="articles/index.html">writing</a>
           <a class="nav__link" href="TPOAF.html">files</a>
-          <a class="nav__link" href="example.html">example</a>
+          <a class="nav__link" href="colophon.html">colophon</a>
           <a
             class="nav__link nav__link--external"
             href="https://github.com/AaronYTDev"
@@ -89,21 +107,55 @@
       <nav class="breadcrumbs" aria-label="Breadcrumb">
         <a href="index.html">home</a>
         <span aria-hidden="true">/</span>
-        <span>example</span>
+        <span>colophon</span>
       </nav>
 
       <article class="article prose">
-        <h1>Example Page</h1>
+        <header>
+          <h1>Colophon</h1>
+          <p class="article-meta">Notes on how this page is put together.</p>
+        </header>
+
+        <h2>Type</h2>
         <p>
-          This is an example page designed by me, aaronYTDev. I doubt this is
-          helpful at all, and this is very unprofessional.
+          Body text is Georgia, with Times New Roman as the fallback. Running
+          heads, dates, and labels use the system monospace face
+          (<code>ui-monospace</code> and friends). Both are already on the
+          machine, so nothing is fetched from a font CDN.
         </p>
+
+        <h2>Colour</h2>
         <p>
-          I would recommend visiting
-          <a href="https://www.example.org" target="_blank" rel="noopener"
-            >this site</a
-          >
-          for a better version of this.
+          Paper and ink, with one accent: <code>#a8431f</code> in the light
+          theme and <code>#e0916a</code> for dark. The palette lives in custom
+          properties at the top of the stylesheet, so a theme is a handful of
+          values rather than a rewrite. Dark mode follows
+          <code>prefers-color-scheme</code> until a visitor picks a side; that
+          choice is stored in <code>localStorage</code>.
+        </p>
+
+        <h2>Markup</h2>
+        <p>
+          Each page is hand-written HTML with a shared stylesheet and one small
+          script. There is no framework, no bundler, and no build step. Netlify
+          serves the repository as it stands. The navigation, footer, and
+          theme boot script are copied between pages, which is the trade-off
+          that keeps the site to three files.
+        </p>
+
+        <h2>Accessibility</h2>
+        <p>
+          Headings run in order, every navigation block has a label, the theme
+          button names its next state, and the menu can be skipped or driven
+          from the keyboard. Motion is limited when the system asks for it.
+        </p>
+
+        <h2>Source</h2>
+        <p>
+          The whole thing is at
+          <a href="https://github.com/AaronYTDev/aaronYTDev-s-Corner"
+            >github.com/AaronYTDev/aaronYTDev-s-Corner</a
+          >. Copy what is useful.
         </p>
       </article>
 
@@ -114,10 +166,7 @@
 
     <footer class="site-footer">
       <div class="container site-footer__inner">
-        <p>
-          © <span data-year>2026</span> aaronYTDev. Hand-written HTML and CSS.
-          No trackers, no build step.
-        </p>
+        <p>© <span data-year>2026</span> aaronYTDev. Built by hand.</p>
         <nav class="footer-links" aria-label="Footer">
           <a href="index.html">home</a>
           <a href="articles/index.html">writing</a>
@@ -126,14 +175,6 @@
             target="_blank"
             rel="noopener"
             >source ↗</a
-          >
-          <a
-            class="destroy-page"
-            href="https://destroy.spritefusion.com/"
-            target="_blank"
-            rel="noopener"
-            title="Open this page in Sprite Fusion's destroy sandbox"
-            >destroy this page 💥</a
           >
         </nav>
       </div>
