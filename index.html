@@ -6,12 +6,12 @@
     <meta name="author" content="aaronYTDev" />
     <meta
       name="theme-color"
-      content="#faf8f3"
+      content="#ffffff"
       media="(prefers-color-scheme: light)"
     />
     <meta
       name="theme-color"
-      content="#191713"
+      content="#0e1012"
       media="(prefers-color-scheme: dark)"
     />
     <link
@@ -25,7 +25,7 @@
     />
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23faf8f3'/%3E%3Crect x='4.5' y='4.5' width='55' height='55' fill='none' stroke='%23a8431f' stroke-width='3'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%231c1916'%3Ea%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316181b'/%3E%3Ctext x='32' y='43' font-family='-apple-system,Segoe UI,Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%236fd7b6'%3Ea%3C/text%3E%3C/svg%3E"
     />
     <script>
       (function () {
@@ -48,10 +48,7 @@
 
     <header class="site-header">
       <div class="container site-header__inner">
-        <a class="brand" href="index.html">
-          <span class="brand__mark" aria-hidden="true">a</span>
-          <span>aaronYTDev's corner</span>
-        </a>
+        <a class="brand" href="index.html">aaronYTDev's corner</a>
         <button
           class="nav-toggle"
           type="button"
@@ -60,16 +57,16 @@
           aria-label="Toggle navigation"
         ></button>
         <nav class="nav" id="site-nav" aria-label="Primary">
-          <a class="nav__link" href="index.html">home</a>
-          <a class="nav__link" href="articles/index.html">writing</a>
-          <a class="nav__link" href="TPOAF.html">files</a>
-          <a class="nav__link" href="colophon.html">colophon</a>
+          <a class="nav__link" href="index.html">Home</a>
+          <a class="nav__link" href="articles/index.html">Writing</a>
+          <a class="nav__link" href="TPOAF.html">Files</a>
+          <a class="nav__link" href="colophon.html">Colophon</a>
           <a
             class="nav__link nav__link--external"
             href="https://github.com/AaronYTDev"
             target="_blank"
             rel="noopener"
-            >github</a
+            >GitHub</a
           >
           <button class="theme-toggle" type="button" aria-label="Switch theme">
             <svg
@@ -108,21 +105,35 @@
         <section class="intro">
           <h1>aaronYTDev</h1>
           <p class="intro__about">
-            I write small tools for Linux, tinker with Fire TV homebrew, and
-            keep notes on both. This page is the shelf they sit on.
+            I write small tools for Linux and tinker with Fire TV. Everything I
+            publish ends up here.
           </p>
           <p class="intro__meta">
             <a href="https://github.com/AaronYTDev">github.com/AaronYTDev</a>
-            <span>writing since May 2026</span>
+            <span>Writing since May 2026</span>
           </p>
         </section>
 
         <section class="block" aria-labelledby="writing-title">
           <div class="block__head">
             <h2 class="block__title" id="writing-title">Writing</h2>
-            <a class="block__note" href="articles/index.html">all posts</a>
+            <a class="block__note" href="articles/index.html">All posts</a>
           </div>
           <ul class="entries">
+            <li>
+              <a class="entry" href="articles/nos.html">
+                <span class="entry__date">7 Dec 2026</span>
+                <span class="entry__body">
+                  <span class="entry__title"
+                    >NOS: an apt-shaped front end for Nix</span
+                  >
+                  <span class="entry__desc"
+                    >A package manager for NixOS with the commands you already
+                    know, built on the Nix profile.</span
+                  >
+                </span>
+              </a>
+            </li>
             <li>
               <a class="entry" href="articles/void.html">
                 <span class="entry__date">6 Nov 2026</span>
@@ -136,7 +147,6 @@
                     repositories.</span
                   >
                 </span>
-                <span class="entry__arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li>
@@ -151,7 +161,6 @@
                     sideloading block on newer Fire TV Sticks.</span
                   >
                 </span>
-                <span class="entry__arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li>
@@ -166,22 +175,6 @@
                     out of the way.</span
                   >
                 </span>
-                <span class="entry__arrow" aria-hidden="true">→</span>
-              </a>
-            </li>
-            <li>
-              <a class="entry" href="articles/Arch2SteamOS.html">
-                <span class="entry__date">3 Jun 2026</span>
-                <span class="entry__body">
-                  <span class="entry__title"
-                    >Arch2SteamOS: making Arch act like SteamOS</span
-                  >
-                  <span class="entry__desc"
-                    >A script that gives an Arch install the SteamOS session
-                    without a reinstall.</span
-                  >
-                </span>
-                <span class="entry__arrow" aria-hidden="true">→</span>
               </a>
             </li>
           </ul>
@@ -190,12 +183,11 @@
         <section class="block" aria-labelledby="projects-title">
           <div class="block__head">
             <h2 class="block__title" id="projects-title">Projects</h2>
-            <span class="block__note">selected work</span>
           </div>
           <ul class="entries">
             <li>
               <a
-                class="entry entry--plain"
+                class="entry"
                 href="https://github.com/AaronYTDev/void-cli"
                 target="_blank"
                 rel="noopener"
@@ -207,12 +199,11 @@
                     and a catalog of third-party repos.</span
                   >
                 </span>
-                <span class="entry__arrow" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a
-                class="entry entry--plain"
+                class="entry"
                 href="https://github.com/AaronYTDev/FYAISA"
                 target="_blank"
                 rel="noopener"
@@ -224,12 +215,11 @@
                     app and a CLI.</span
                   >
                 </span>
-                <span class="entry__arrow" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a
-                class="entry entry--plain"
+                class="entry"
                 href="https://github.com/AaronYTDev/fastfetch-config"
                 target="_blank"
                 rel="noopener"
@@ -240,12 +230,11 @@
                     >A TUI for editing fastfetch's settings file.</span
                   >
                 </span>
-                <span class="entry__arrow" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a
-                class="entry entry--plain"
+                class="entry"
                 href="https://github.com/AaronYTDev/NOS"
                 target="_blank"
                 rel="noopener"
@@ -253,16 +242,15 @@
                 <span class="entry__body">
                   <span class="entry__title">NOS</span>
                   <span class="entry__desc"
-                    >An apt-style package manager for Nix, for people who find
-                    Nix confusing.</span
+                    >An apt-style package manager for NixOS, built on the Nix
+                    profile.</span
                   >
                 </span>
-                <span class="entry__arrow" aria-hidden="true">↗</span>
               </a>
             </li>
             <li>
               <a
-                class="entry entry--plain"
+                class="entry"
                 href="https://github.com/AaronYTDev/Arch2SteamOS"
                 target="_blank"
                 rel="noopener"
@@ -274,7 +262,6 @@
                     SteamOS.</span
                   >
                 </span>
-                <span class="entry__arrow" aria-hidden="true">↗</span>
               </a>
             </li>
           </ul>
@@ -286,25 +273,23 @@
           </div>
           <ul class="entries">
             <li>
-              <a class="entry entry--plain" href="TPOAF.html">
+              <a class="entry" href="TPOAF.html">
                 <span class="entry__body">
                   <span class="entry__title">The Plaster Of All Files</span>
                   <span class="entry__desc"
                     >Everything I hand out, in one list.</span
                   >
                 </span>
-                <span class="entry__arrow" aria-hidden="true">→</span>
               </a>
             </li>
             <li>
-              <a class="entry entry--plain" href="unityhub://2021.3.16f1">
+              <a class="entry" href="unityhub://2021.3.16f1">
                 <span class="entry__body">
                   <span class="entry__title">MarrowSDK editor</span>
                   <span class="entry__desc"
                     >Open Unity 2021.3.16f1 in Unity Hub.</span
                   >
                 </span>
-                <span class="entry__arrow" aria-hidden="true">↗</span>
               </a>
             </li>
           </ul>
@@ -316,13 +301,13 @@
       <div class="container site-footer__inner">
         <p>© <span data-year>2026</span> aaronYTDev. Built by hand.</p>
         <nav class="footer-links" aria-label="Footer">
-          <a href="index.html">home</a>
-          <a href="articles/index.html">writing</a>
+          <a href="index.html">Home</a>
+          <a href="articles/index.html">Writing</a>
           <a
             href="https://github.com/AaronYTDev/aaronYTDev-s-Corner"
             target="_blank"
             rel="noopener"
-            >source ↗</a
+            >Source</a
           >
         </nav>
       </div>

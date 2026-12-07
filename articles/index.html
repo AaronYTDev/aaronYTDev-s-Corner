@@ -6,12 +6,12 @@
     <meta name="author" content="aaronYTDev" />
     <meta
       name="theme-color"
-      content="#faf8f3"
+      content="#ffffff"
       media="(prefers-color-scheme: light)"
     />
     <meta
       name="theme-color"
-      content="#191713"
+      content="#0e1012"
       media="(prefers-color-scheme: dark)"
     />
     <link
@@ -25,7 +25,7 @@
     />
     <link
       rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23faf8f3'/%3E%3Crect x='4.5' y='4.5' width='55' height='55' fill='none' stroke='%23a8431f' stroke-width='3'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%231c1916'%3Ea%3C/text%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316181b'/%3E%3Ctext x='32' y='43' font-family='-apple-system,Segoe UI,Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%236fd7b6'%3Ea%3C/text%3E%3C/svg%3E"
     />
     <script>
       (function () {
@@ -49,7 +49,6 @@
     <header class="site-header">
       <div class="container site-header__inner">
         <a class="brand" href="../index.html">
-          <span class="brand__mark" aria-hidden="true">a</span>
           <span>aaronYTDev's corner</span>
         </a>
         <button
@@ -60,16 +59,16 @@
           aria-label="Toggle navigation"
         ></button>
         <nav class="nav" id="site-nav" aria-label="Primary">
-          <a class="nav__link" href="../index.html">home</a>
-          <a class="nav__link" href="index.html">writing</a>
-          <a class="nav__link" href="../TPOAF.html">files</a>
-          <a class="nav__link" href="../colophon.html">colophon</a>
+          <a class="nav__link" href="../index.html">Home</a>
+          <a class="nav__link" href="index.html">Writing</a>
+          <a class="nav__link" href="../TPOAF.html">Files</a>
+          <a class="nav__link" href="../colophon.html">Colophon</a>
           <a
             class="nav__link nav__link--external"
             href="https://github.com/AaronYTDev"
             target="_blank"
             rel="noopener"
-            >github</a
+            >GitHub</a
           >
           <button class="theme-toggle" type="button" aria-label="Switch theme">
             <svg
@@ -116,10 +115,24 @@
         <div class="block__head">
           <h2 class="block__title" id="all-title">All posts</h2>
           <span class="block__note"
-            ><span data-article-count>6</span> total</span
+            ><span data-article-count>7</span> total</span
           >
         </div>
         <ul class="entries">
+          <li>
+            <a class="entry" href="nos.html">
+              <span class="entry__date">7 Dec 2026</span>
+              <span class="entry__body">
+                <span class="entry__title"
+                  >NOS: an apt-shaped front end for Nix</span
+                >
+                <span class="entry__desc"
+                  >A package manager for NixOS with the commands you already
+                  know, built on the Nix profile.</span
+                >
+              </span>
+            </a>
+          </li>
           <li>
             <a class="entry" href="void.html">
               <span class="entry__date">6 Nov 2026</span>
@@ -133,7 +146,6 @@
                   give you dead sources.</span
                 >
               </span>
-              <span class="entry__arrow" aria-hidden="true">→</span>
             </a>
           </li>
           <li>
@@ -147,7 +159,6 @@
                   >Amazon blocked sideloading on newer Fire TV Sticks, so we used their own developer tools to get around it.</span
                 >
               </span>
-              <span class="entry__arrow" aria-hidden="true">→</span>
             </a>
           </li>
           <li>
@@ -161,7 +172,6 @@
                   >A TUI for fastfetch settings. It's on v1.6.7 now, and it saves you from editing config files by hand.</span
                 >
               </span>
-              <span class="entry__arrow" aria-hidden="true">→</span>
             </a>
           </li>
           <li>
@@ -173,7 +183,6 @@
                   >A script for people who want the SteamOS experience without reinstalling or dealing with community distros.</span
                 >
               </span>
-              <span class="entry__arrow" aria-hidden="true">→</span>
             </a>
           </li>
           <li>
@@ -185,7 +194,6 @@
                   >New address, same stuff. That's the whole post.</span
                 >
               </span>
-              <span class="entry__arrow" aria-hidden="true">→</span>
             </a>
           </li>
           <li>
@@ -197,7 +205,6 @@
                   >Two years of thinking about it, and then I finally made the page. This is post one.</span
                 >
               </span>
-              <span class="entry__arrow" aria-hidden="true">→</span>
             </a>
           </li>
         </ul>
@@ -208,13 +215,13 @@
       <div class="container site-footer__inner">
         <p>© <span data-year>2026</span> aaronYTDev. Built by hand.</p>
         <nav class="footer-links" aria-label="Footer">
-          <a href="../index.html">home</a>
-          <a href="index.html">writing</a>
+          <a href="../index.html">Home</a>
+          <a href="index.html">Writing</a>
           <a
             href="https://github.com/AaronYTDev/aaronYTDev-s-Corner"
             target="_blank"
             rel="noopener"
-            >source ↗</a
+            >Source</a
           >
         </nav>
       </div>

@@ -18,7 +18,7 @@ articles/             The writing section
   template.html         Template for new posts
   *.html                Individual posts
 assets/
-  css/style.css       Shared theme, paper by default with a dark mode
+  css/style.css       Shared theme, light and dark
   js/main.js          Theme toggle, mobile nav, active links, reading progress
 _redirects            301 from the old /example.html path
 sitemap.xml           Page list for search engines
@@ -27,19 +27,20 @@ robots.txt            Crawl rules and the sitemap location
 
 ## Theme
 
-Paper coloured by default, warm dark mode behind the toggle in the header. The
+White by default, near-black in dark mode, with a single green accent. The
 choice goes into `localStorage`. If a visitor has never picked one, the page
 follows their `prefers-color-scheme` instead.
 
 The palette is a small set of custom properties at the top of `style.css`.
-Changing a theme means changing those values, not the rules below them.
+Changing a theme means changing those values, not the rules below them. The
+body face is the system UI sans; monospace is used only for code.
 
 ## Adding a post
 
 1. Copy `articles/template.html` to a new file in `articles/`.
 2. Fill in the title, date, writer, and body.
 3. Link it from `articles/index.html`, and from the Writing block on
-   `index.html` if it belongs in the top three.
+   `index.html` if it belongs in the top four.
 
 The post count on the writing index is counted from the page at load time, so
 only the static fallback number in the HTML needs a bump.
